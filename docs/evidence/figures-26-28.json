@@ -1,0 +1,78 @@
+{
+  "batch": "26-28",
+  "totalFigures": 9,
+  "figures": [
+    {
+      "chapter": "26",
+      "file": "26-mdp.svg",
+      "concept": "路径规划的 MDP 回路：状态、动作、奖励、转移与策略网络",
+      "origin": "original",
+      "standalone_svg": true,
+      "license": "originally authored for this repository"
+    },
+    {
+      "chapter": "26",
+      "file": "26-shift.svg",
+      "concept": "模仿学习的分布偏移与误差复合，以及 DAgger 扩大的状态覆盖",
+      "origin": "original",
+      "standalone_svg": true,
+      "license": "originally authored for this repository"
+    },
+    {
+      "chapter": "26",
+      "file": "26-reward-hacking.svg",
+      "concept": "同一四步动作序列下，稠密“靠近加分”与稀疏奖励的得分对比",
+      "origin": "original",
+      "standalone_svg": true,
+      "license": "originally authored for this repository"
+    },
+    {
+      "chapter": "27",
+      "file": "27-timeline.svg",
+      "concept": "趋势条目的证据等级（线型）与时间尺度（列）",
+      "origin": "original",
+      "standalone_svg": true,
+      "license": "originally authored for this repository"
+    },
+    {
+      "chapter": "27",
+      "file": "27-hybrid.svg",
+      "concept": "学习型组件叠在经典规划层之上、几何与安全层独立运行",
+      "origin": "original",
+      "standalone_svg": true,
+      "license": "originally authored for this repository"
+    },
+    {
+      "chapter": "27",
+      "file": "27-headway.svg",
+      "concept": "队列行驶最小车距的三段拆解，以及延迟加倍时位移同比变长",
+      "origin": "original",
+      "standalone_svg": true,
+      "license": "originally authored for this repository"
+    },
+    {
+      "chapter": "28",
+      "file": "28-stack.svg",
+      "concept": "完整导航栈的模块划分与数据流，含反馈回路",
+      "origin": "original",
+      "standalone_svg": true,
+      "license": "originally authored for this repository"
+    },
+    {
+      "chapter": "28",
+      "file": "28-lookahead.svg",
+      "concept": "前瞻距离过短（频繁转向）与过长（切角、超前）的两种后果",
+      "origin": "original",
+      "standalone_svg": true,
+      "license": "originally authored for this repository"
+    },
+    {
+      "chapter": "28",
+      "file": "28-lookahead-arclength.svg",
+      "concept": "按索引跳选与按累积弧长取点的差别：前者前瞻距离不等",
+      "origin": "original",
+      "standalone_svg": true,
+      "license": "originally authored for this repository"
+    }
+  ]
+}
