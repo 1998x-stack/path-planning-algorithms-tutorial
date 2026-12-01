@@ -42,6 +42,14 @@
       "status": "derived"
     },
     {
+      "id": "lookahead-arclength",
+      "claim": "前瞻点应依据累积弧长 s_now + d_la 选取（式 1–2）；按固定顶点数跳选在前瞻距离意义上不是常数，图 28-lookahead-arclength.svg 中两种取点的间距分别为 108.5/135.9 与恒为 60",
+      "kind": "derived",
+      "source_url": null,
+      "locator": "28.html 接口陷阱一节与图 28-lookahead-arclength.svg（弧长由图中折线坐标算出）",
+      "status": "derived"
+    },
+    {
       "id": "scope",
       "claim": "本章为教学尺度导航栈，不含定位融合、传感器标定、故障处理与安全认证，不可直接部署到真车",
       "kind": "derived",
