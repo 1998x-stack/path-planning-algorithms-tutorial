@@ -34,6 +34,14 @@
       "status": "verified"
     },
     {
+      "id": "reward-shaping",
+      "claim": "基于势函数的奖励变换 r' = r + γΦ(s') − Φ(s)（γ∈(0,1]）保持最优策略集合不变；不满足该形式的稠密项可能改变最优策略，使策略利用得分捷径",
+      "kind": "primary-paper",
+      "source_url": null,
+      "locator": "Ng, Harada & Russell (1999), Policy Invariance Under Reward Transformations, ICML；26.html 式 (1) 与图 26-reward-hacking.svg",
+      "status": "verified"
+    },
+    {
       "id": "reward-hacking",
       "claim": "稠密奖励可能被策略利用（如往复振荡累积逼近奖励）而非真正到达目标",
       "kind": "derived",
