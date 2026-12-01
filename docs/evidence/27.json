@@ -50,6 +50,14 @@
       "status": "derived"
     },
     {
+      "id": "headway-bound",
+      "claim": "等初速、恒定减速度假设下，同一车道不相撞的必要条件为 g ≥ v·τ + v²/(2a_f) − v²/(2a_l)，其中 τ 含通信与响应延迟",
+      "kind": "derived",
+      "source_url": null,
+      "locator": "27.html 式 (1) 与图 27-headway.svg；由一维匀减速制动距离 s=v²/(2a) 整理得到",
+      "status": "derived"
+    },
+    {
       "id": "forecast-levels",
       "claim": "本章对“基础模型受限场景试点”“V2X 试点”“通用语义规划”“量子规划”等条目给出的时间与证据分级，均为编辑判断而非任何机构路线图",
       "kind": "derived",
